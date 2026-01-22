@@ -29,9 +29,11 @@ This project bridges **Data Science** and **Consumer Health**.
 ---
 
 ## 📸 Demo
-*(You can add a screenshot of your app here later)*
 
----
+
+---<img width="1919" height="910" alt="Screenshot 2026-01-22 144504" src="https://github.com/user-attachments/assets/607ec1ac-07de-4274-8caa-f106e98ef718" />
+<img width="1918" height="913" alt="Screenshot 2026-01-22 144530" src="https://github.com/user-attachments/assets/7d7a39c2-7ac7-4bea-94ea-bfb96b961518" />
+
 
 ## ⚙️ How to Run Locally
 
